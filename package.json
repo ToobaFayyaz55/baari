@@ -1,0 +1,41 @@
+{
+  "name": "baari",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A savings committee (ROSCA) run by a smart contract instead of an organiser",
+  "scripts": {
+    "compile": "hardhat build && node scripts/export-contracts.mjs",
+    "typecheck": "tsc -p . && tsc -p web",
+    "test": "hardhat test",
+    "chain": "hardhat node",
+    "seed": "hardhat run scripts/seed-local.ts --network localhost",
+    "dev": "vite web",
+    "build": "tsc -p web && vite build web",
+    "deploy:sepolia": "vite web --mode sepolia --open /#/deploy",
+    "test:e2e": "playwright test"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "devDependencies": {
+    "@fontsource-variable/anek-latin": "^6.0.0",
+    "@nomicfoundation/hardhat-toolbox-viem": "^5.0.7",
+    "@openzeppelin/contracts": "^5.6.1",
+    "@playwright/test": "^1.63.0",
+    "@tanstack/react-query": "^5.108.10",
+    "@types/node": "^22.20.8",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "forge-std": "github:foundry-rs/forge-std#v1.18.0",
+    "hardhat": "^3.25.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "solc": "^0.8.35",
+    "typescript": "^5.9.3",
+    "viem": "^2.58.15",
+    "vite": "^8.4.6",
+    "wagmi": "^3.7.12"
+  }
+}
